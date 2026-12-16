@@ -1,0 +1,144 @@
+{
+  "enabled": false,
+  "destination_chat_id": -100000000001,
+  "destination_thread_id": null,
+  "error_destination_chat_id": 100000000002,
+  "report_copy_chat_ids": [
+    100000000003
+  ],
+  "coach_report_enabled": false,
+  "scan_interval_seconds": 300,
+  "duration_minutes": {
+    "min": 20,
+    "max": 120
+  },
+  "stability_observations": 2,
+  "global_timeout_seconds": 5400,
+  "worker_concurrency": 1,
+  "agy_accounts": {
+    "accounts": [
+      {
+        "id": "primary"
+      },
+      {
+        "id": "secondary"
+      }
+    ],
+    "weights": {
+      "primary": 1,
+      "secondary": 2
+    }
+  },
+  "retry": {
+    "max_attempts": 3,
+    "delays_seconds": [
+      60,
+      300
+    ],
+    "jitter_ratio": 0.2
+  },
+  "retention": {
+    "enabled": true,
+    "minimum_free_mb": 1536,
+    "target_free_mb": 2560,
+    "minimum_delete_age_minutes": 15,
+    "queued_media_hours": 6,
+    "rules": {
+      "work_media": {
+        "max_age_hours": 6,
+        "max_mb": 256
+      },
+      "output_media": {
+        "max_age_hours": 1,
+        "max_mb": 256
+      },
+      "output_artifacts": {
+        "max_age_hours": 168,
+        "max_mb": 64
+      },
+      "fireflies_cache": {
+        "max_age_hours": 720,
+        "max_mb": 100
+      },
+      "delivery_bundles": {
+        "max_age_hours": 168,
+        "max_mb": 25
+      },
+      "logs": {
+        "max_age_hours": 336,
+        "max_mb": 10
+      },
+      "report_replays": {
+        "max_age_hours": 168,
+        "max_mb": 25
+      },
+      "backups": {
+        "max_age_hours": 336,
+        "max_mb": 20
+      },
+      "legacy_exports": {
+        "max_age_hours": 720,
+        "max_mb": 64
+      },
+      "live_meet_audit": {
+        "max_age_hours": 720,
+        "max_mb": 20
+      },
+      "temporary_files": {
+        "max_age_hours": 1,
+        "max_mb": 5
+      }
+    }
+  },
+  "watched_folders": [
+    {
+      "id": "demo_folder_01",
+      "name": "Apple Live"
+    },
+    {
+      "id": "demo_folder_02",
+      "name": "Microsoft Live"
+    },
+    {
+      "id": "demo_folder_03",
+      "name": "Amazon Live"
+    },
+    {
+      "id": "demo_folder_04",
+      "name": "Samsung Live"
+    },
+    {
+      "id": "demo_folder_05",
+      "name": "Sony Live"
+    },
+    {
+      "id": "demo_folder_06",
+      "name": "Adobe Live"
+    },
+    {
+      "id": "demo_folder_07",
+      "name": "Intel Live"
+    },
+    {
+      "id": "demo_folder_08",
+      "name": "Dell Live"
+    },
+    {
+      "id": "demo_folder_09",
+      "name": "Lenovo Live"
+    },
+    {
+      "id": "demo_folder_10",
+      "name": "Nokia Live"
+    },
+    {
+      "id": "demo_folder_11",
+      "name": "Cisco Live"
+    }
+  ],
+  "google_sheets": {
+    "editors": [
+      "editor@example.invalid"
+    ]
+  }
+}

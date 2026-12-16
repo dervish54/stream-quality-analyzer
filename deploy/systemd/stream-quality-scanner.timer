@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Stream Quality Drive scanner every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Persistent=true
+Unit=stream-quality-scanner.service
+
+[Install]
+WantedBy=timers.target

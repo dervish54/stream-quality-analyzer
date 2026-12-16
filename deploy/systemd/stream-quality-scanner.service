@@ -1,0 +1,14 @@
+[Unit]
+Description=Stream Quality Google Drive scanner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+TimeoutStartSec=240
+User=stream-quality
+Group=stream-quality
+WorkingDirectory=/opt/stream-quality
+Environment=PYTHONUNBUFFERED=1
+Environment=STREAM_QUALITY_ENV_FILE=/opt/stream-quality/.env
+ExecStart=/opt/stream-quality/.venv/bin/python -m stream_quality.cli scan

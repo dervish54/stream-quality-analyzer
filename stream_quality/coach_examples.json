@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "examples": [
+    {
+      "id": "demo-1",
+      "kind": "cta",
+      "type": "after_trade_result",
+      "text_source": "Ya cerró la operación y quedó una ganancia pequeña. Vamos a revisar cómo se movió el precio.",
+      "text_ru": "Сделка закрылась с небольшой прибылью. Давайте посмотрим, как двигалась цена.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-1",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-2",
+      "kind": "cta",
+      "type": "before_entry_or_signal",
+      "text_source": "Todavía no hay señal. Fíjense cómo el precio se queda cerca de ese nivel.",
+      "text_ru": "Сигнала пока нет. Обратите внимание, как цена держится рядом с этим уровнем.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-2",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-3",
+      "kind": "cta",
+      "type": "before_entry_or_signal",
+      "text_source": "Estoy mirando si el precio logra salir de este rango. Por ahora sigue dentro.",
+      "text_ru": "Смотрю, выйдет ли цена из этого диапазона. Пока она остается внутри.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-3",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-4",
+      "kind": "cta",
+      "type": "before_entry_or_signal",
+      "text_source": "La vela sigue abierta. Esperemos a ver dónde termina antes de hablar de una entrada.",
+      "text_ru": "Свеча еще формируется. Давайте посмотрим, где она закроется, прежде чем говорить о входе.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-4",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-5",
+      "kind": "cta",
+      "type": "after_trade_result",
+      "text_source": "La operación terminó con una pérdida. Voy a mostrarles dónde cambió el movimiento.",
+      "text_ru": "Сделка закрылась с убытком. Покажу, где изменилось движение цены.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-5",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-6",
+      "kind": "cta",
+      "type": "before_entry_or_signal",
+      "text_source": "Estoy pendiente de ese techo del rango. Aún no aparece la señal que estoy observando.",
+      "text_ru": "Слежу за верхней границей диапазона. Сигнала, который я отслеживаю, пока нет.",
+      "language": "es",
+      "approved": true,
+      "route_version": "vip-bot-v1",
+      "source": {
+        "report_id": "synthetic-demo-6",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-7",
+      "kind": "interaction",
+      "type": "like_prompt",
+      "text_source": "Si les gusta ver el gráfico en vivo, dejen su me gusta.",
+      "text_ru": "Если вам нравится смотреть график в прямом эфире, поставьте лайк.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-7",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-8",
+      "kind": "interaction",
+      "type": "comment_prompt",
+      "text_source": "¿Qué parte del gráfico les cuesta interpretar? Cuéntenme en los comentarios.",
+      "text_ru": "Какую часть графика вам сложнее всего понимать? Напишите в комментариях.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-8",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-9",
+      "kind": "interaction",
+      "type": "like_prompt",
+      "text_source": "Si les sirvió esta explicación sobre las velas, marquen me gusta.",
+      "text_ru": "Если объяснение про свечи было полезным, поставьте лайк.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-9",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-10",
+      "kind": "interaction",
+      "type": "subscription_prompt",
+      "text_source": "Suscríbanse si quieren seguir las próximas sesiones en vivo.",
+      "text_ru": "Подпишитесь, если хотите следить за следующими прямыми эфирами.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-10",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-11",
+      "kind": "interaction",
+      "type": "subscription_prompt",
+      "text_source": "Si recién llegan al canal, pueden suscribirse para ver los próximos análisis.",
+      "text_ru": "Если вы недавно на канале, можете подписаться, чтобы смотреть следующие разборы.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-11",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-12",
+      "kind": "interaction",
+      "type": "like_prompt",
+      "text_source": "Si quieren más repasos de gráficos como este, déjenme un me gusta.",
+      "text_ru": "Если хотите больше таких разборов графиков, поставьте лайк.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-12",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-13",
+      "kind": "interaction",
+      "type": "subscription_prompt",
+      "text_source": "Suscríbanse al canal si les interesa seguir esta serie sobre lectura de gráficos.",
+      "text_ru": "Подпишитесь на канал, если вам интересно продолжение серии о чтении графиков.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-13",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-14",
+      "kind": "interaction",
+      "type": "comment_prompt",
+      "text_source": "¿En qué momento notaron el cambio de tendencia? Los leo en los comentarios.",
+      "text_ru": "В какой момент вы заметили смену тренда? Жду ваши ответы в комментариях.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-14",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-15",
+      "kind": "interaction",
+      "type": "like_prompt",
+      "text_source": "Si están disfrutando la sesión, apoyen el directo con un me gusta.",
+      "text_ru": "Если вам нравится эфир, поддержите его лайком.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-15",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-16",
+      "kind": "interaction",
+      "type": "subscription_prompt",
+      "text_source": "Pueden suscribirse para encontrar más sesiones donde repasamos operaciones cerradas.",
+      "text_ru": "Можете подписаться, чтобы смотреть другие эфиры с разборами закрытых сделок.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-16",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-17",
+      "kind": "interaction",
+      "type": "like_prompt",
+      "text_source": "¿Les resultó claro el dibujo del rango? Si fue así, dejen su me gusta.",
+      "text_ru": "Понятно ли я показал диапазон на графике? Если да, поставьте лайк.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-17",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-18",
+      "kind": "interaction",
+      "type": "comment_prompt",
+      "text_source": "Déjenme en los comentarios qué tema les gustaría ver en otro directo.",
+      "text_ru": "Напишите в комментариях, какую тему вы хотели бы увидеть в следующем эфире.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-18",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-19",
+      "kind": "interaction",
+      "type": "subscription_prompt",
+      "text_source": "Si quieren acompañarnos en los próximos directos, suscríbanse al canal.",
+      "text_ru": "Если хотите присоединиться к следующим эфирам, подпишитесь на канал.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-19",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-20",
+      "kind": "vip",
+      "type": "free_access",
+      "text_source": "El material gratuito está disponible desde mi perfil. Ahí también encuentran el acceso a la comunidad vip.",
+      "text_ru": "Бесплатные материалы доступны через мой профиль. Там же можно найти вход в VIP-сообщество.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-20",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-21",
+      "kind": "vip",
+      "type": "promo_or_contest",
+      "text_source": "Estamos preparando un concurso de lectura de gráficos. En mi perfil y en la comunidad vip encontrarán los detalles.",
+      "text_ru": "Мы готовим конкурс по чтению графиков. Подробности найдете в моем профиле и в VIP-сообществе.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-21",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-22",
+      "kind": "vip",
+      "type": "vip_sessions",
+      "text_source": "En la comunidad vip tenemos sesiones para repasar gráficos en grupo. Entren desde mi perfil para consultar el horario.",
+      "text_ru": "В VIP-сообществе проходят групповые разборы графиков. Перейдите через мой профиль, чтобы посмотреть расписание.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-22",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-23",
+      "kind": "vip",
+      "type": "education",
+      "text_source": "Un rango se forma cuando el precio oscila entre una zona alta y una baja. Miren cómo se ve aquí.",
+      "text_ru": "Диапазон образуется, когда цена колеблется между верхней и нижней зонами. Посмотрите, как это выглядит здесь.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-23",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-24",
+      "kind": "vip",
+      "type": "free_access",
+      "text_source": "Pueden ver la guía gratuita de velas desde mi perfil. La comunidad vip también tiene acceso a la guía.",
+      "text_ru": "Бесплатную памятку по свечам можно открыть через мой профиль. В VIP-сообществе она тоже доступна.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-24",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-25",
+      "kind": "vip",
+      "type": "trader_community",
+      "text_source": "En la comunidad de traders compartimos capturas para comentar lo que vemos. Pueden entrar desde mi perfil a la comunidad vip.",
+      "text_ru": "В сообществе трейдеров мы делимся скриншотами и обсуждаем увиденное. В VIP-сообщество можно попасть через мой профиль.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-25",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-26",
+      "kind": "vip",
+      "type": "education",
+      "text_source": "Una mecha muestra hasta dónde llegó el precio durante la vela. El cuerpo señala la apertura y el cierre.",
+      "text_ru": "Тень свечи показывает, до какого уровня доходила цена. Тело свечи отмечает открытие и закрытие.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-26",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-27",
+      "kind": "vip",
+      "type": "free_access",
+      "text_source": "El repaso gratuito de esta sesión está en mi perfil. También lo dejamos en la comunidad vip.",
+      "text_ru": "Бесплатный разбор этого эфира доступен в моем профиле. Мы также разместили его в VIP-сообществе.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-27",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-28",
+      "kind": "vip",
+      "type": "trader_community",
+      "text_source": "En la comunidad vip comentamos gráficos y compartimos preguntas entre traders. El acceso está en mi perfil.",
+      "text_ru": "В VIP-сообществе трейдеры обсуждают графики и делятся вопросами. Вход доступен через мой профиль.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-28",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-29",
+      "kind": "vip",
+      "type": "vip_sessions",
+      "text_source": "En la próxima sesión vip vamos a repasar las velas del cierre. Desde mi perfil pueden entrar a la comunidad y ver el horario.",
+      "text_ru": "На следующей VIP-сессии разберем свечи в конце торгов. Через мой профиль можно войти в сообщество и посмотреть расписание.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-29",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-30",
+      "kind": "vip",
+      "type": "promo_or_contest",
+      "text_source": "Tenemos una dinámica de preguntas para celebrar el canal. Revisen mi perfil o la comunidad vip para conocer cómo participar.",
+      "text_ru": "В честь канала мы проводим викторину. Условия участия найдете в моем профиле или в VIP-сообществе.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-30",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-31",
+      "kind": "vip",
+      "type": "vip_sessions",
+      "text_source": "La sesión vip de hoy incluye un repaso de gráficos enviados por la comunidad. Entren desde mi perfil para ver los detalles.",
+      "text_ru": "Сегодня на VIP-сессии разберем графики, присланные участниками. Перейдите через мой профиль, чтобы узнать подробности.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-31",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-32",
+      "kind": "vip",
+      "type": "vip_sessions",
+      "text_source": "En las sesiones vip dejamos espacio para preguntas sobre el gráfico. El acceso a la comunidad está en mi perfil.",
+      "text_ru": "На VIP-сессиях мы оставляем время для вопросов по графику. Вход в сообщество есть в моем профиле.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-32",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-33",
+      "kind": "vip",
+      "type": "free_access",
+      "text_source": "La plantilla gratuita para anotar operaciones está en mi perfil. También pueden encontrarla en la comunidad vip.",
+      "text_ru": "Бесплатный шаблон для записи сделок есть в моем профиле. Его также можно найти в VIP-сообществе.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-33",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-34",
+      "kind": "vip",
+      "type": "promo_or_contest",
+      "text_source": "Abrimos un concurso de capturas de gráficos. En mi perfil y en la comunidad vip pueden consultar las bases.",
+      "text_ru": "Мы открыли конкурс скриншотов графиков. Правила можно посмотреть в моем профиле и в VIP-сообществе.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-34",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-35",
+      "kind": "vip",
+      "type": "ai_bot",
+      "text_source": "El bot con inteligencia artificial ayuda a ordenar las notas de la sesión. Aquí les muestro cómo presenta el resumen.",
+      "text_ru": "Бот с искусственным интеллектом помогает упорядочить заметки с эфира. Покажу, как он оформляет сводку.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-35",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-36",
+      "kind": "vip",
+      "type": "education",
+      "text_source": "Cuando hablamos de tendencia, miramos la dirección general del precio. En este gráfico se ven máximos cada vez más altos.",
+      "text_ru": "Когда мы говорим о тренде, мы смотрим на общее направление цены. На этом графике видны последовательно повышающиеся максимумы.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-36",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    },
+    {
+      "id": "demo-37",
+      "kind": "vip",
+      "type": "promo_or_contest",
+      "text_source": "Hay una promoción para acceder a la comunidad vip. Consulten las condiciones desde mi perfil o dentro de la comunidad.",
+      "text_ru": "Сейчас действует акция на доступ в VIP-сообщество. Условия можно посмотреть через мой профиль или внутри сообщества.",
+      "language": "es",
+      "approved": true,
+      "route_version": null,
+      "source": {
+        "report_id": "synthetic-demo-37",
+        "utterance_ids": [
+          "u1"
+        ]
+      }
+    }
+  ]
+}

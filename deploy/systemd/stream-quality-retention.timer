@@ -1,0 +1,11 @@
+[Unit]
+Description=Prune Stream Quality runtime artifacts hourly
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=10min
+Persistent=true
+Unit=stream-quality-retention.service
+
+[Install]
+WantedBy=timers.target

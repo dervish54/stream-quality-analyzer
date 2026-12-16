@@ -1,0 +1,25 @@
+[Unit]
+Description=Stream Quality report worker
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=stream-quality
+Group=stream-quality
+WorkingDirectory=/opt/stream-quality
+Environment=PYTHONUNBUFFERED=1
+Environment=STREAM_QUALITY_ENV_FILE=/opt/stream-quality/.env
+Environment=STREAM_QUALITY_RUNTIME_ROOT=/opt/stream-quality/runtime/stream_quality
+ExecStartPre=/opt/stream-quality/.venv/bin/python -m stream_quality.cli preflight
+ExecStart=/opt/stream-quality/.venv/bin/python -m stream_quality.cli worker
+Restart=always
+RestartSec=15
+Nice=10
+TimeoutStartSec=240
+TimeoutStopSec=120
+
+[Install]
+WantedBy=multi-user.target
