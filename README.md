@@ -18,17 +18,17 @@ Several managers used the system. The agency accelerated recruitment as routine 
 | Opportunities without a follow-up | 3 of 9 | 0 of 11 |
 | Calls to action classified as complete | 2 of 5 | 1 of 4 |
 | Longest gap in audience contact | 6:48 | 1:05 |
-| Manager summary in Russian | [View HTML](examples/needs-improvement/manager.html) | [View HTML](examples/moderate-performer/manager.html) |
-| Creator feedback | [Spanish](examples/needs-improvement/coach-es.html) · [Russian](examples/needs-improvement/coach-ru.html) | [Spanish](examples/moderate-performer/coach-es.html) · [Russian](examples/moderate-performer/coach-ru.html) |
-| Redacted workbooks | [Download XLSX](examples/needs-improvement/report.xlsx) | [Download XLSX](examples/moderate-performer/report.xlsx) |
+| Manager summary in Russian | [View HTML](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/manager.html) | [View HTML](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/manager.html) |
+| Creator feedback | [Spanish](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/coach-es.html) · [Russian](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/coach-ru.html) | [Spanish](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/coach-es.html) · [Russian](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/coach-ru.html) |
+| Redacted workbooks | [Download XLSX](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/report.xlsx) | [Download XLSX](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/report.xlsx) |
 
 The first creator left three opportunities unused. The second kept the conversation moving but often skipped part of the invitation. These are different coaching needs. The labels describe the excerpts only. The samples differ in length and do not establish an overall ranking.
 
 | Manager view · Needs improvement | Creator view · Moderate performer |
 |---|---|
-| ![Russian manager report](examples/needs-improvement/manager.png) | ![Spanish creator feedback](examples/moderate-performer/coach-es.png) |
+| ![Russian manager report](docs/examples/needs-improvement/manager.png) | ![Spanish creator feedback](docs/examples/moderate-performer/coach-es.png) |
 
-Open the HTML files locally with the examples folder intact. GitHub’s file viewer shows the source. Each report links to its other language or role and its workbook.
+Each report opens in the browser. Use the links at the top to switch between the manager summary and coaching in Spanish or Russian, or download the workbook.
 
 ### Reading the examples
 
@@ -36,7 +36,7 @@ I used anonymized Spanish transcript excerpts and Luna with medium reasoning. I 
 
 The phone walkthroughs are AI reconstructions, retouched for publication. They illustrate what a reviewer might see. They were never used to score the original broadcasts. A text classification cannot establish that a creator showed every step on screen.
 
-The workbooks model the historical subscription and fallback pricing assumptions. [Cost assumptions and reference rates](examples/costs.html) explain the estimates. No live client data, Google Sheets or Telegram destinations are linked.
+The workbooks model the historical subscription and fallback pricing assumptions. [Cost assumptions and reference rates](https://dervish54.github.io/stream-quality-analyzer/examples/costs.html) explain the estimates. No live client data, Google Sheets or Telegram destinations are linked.
 
 ## Production workflow
 
@@ -64,7 +64,7 @@ flowchart LR
 | Engineering question | Implementation |
 |---|---|
 | How does an interrupted job resume? | [Job state](stream_quality/job_store.py) and [worker](stream_quality/worker.py) |
-| Can a reviewer trace a finding? | [Row-level annotations](stream_quality/analysis.py), [frame selection](stream_quality/visual_cta.py) and [evidence checks](docs/visual-example.md) |
+| Can a reviewer trace a finding? | [Row-level annotations](stream_quality/analysis.py), [frame selection](stream_quality/visual_cta.py) and [evidence checks](stream_quality/delivery_proof.py) |
 | How are outputs checked before delivery? | [Pipeline validation](stream_quality/pipeline.py) and [offline tests](scripts/) |
 | How do the two audiences get different advice? | [Manager report](stream_quality/manager_report.py) and [multilingual coaching](stream_quality/coach_report.py) |
 

@@ -34,8 +34,8 @@ logs/
 *.csv
 
 # Only curated portfolio exports
-!examples/needs-improvement/report.xlsx
-!examples/moderate-performer/report.xlsx
-!examples/*/walkthrough.webp
-!examples/*/manager.png
-!examples/*/coach-es.png
+!docs/examples/needs-improvement/report.xlsx
+!docs/examples/moderate-performer/report.xlsx
+!docs/examples/*/walkthrough.webp
+!docs/examples/*/manager.png
+!docs/examples/*/coach-es.png
