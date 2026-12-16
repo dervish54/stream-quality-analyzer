@@ -8,7 +8,7 @@ I joined an international influencer agency as a project manager. Managers revie
 
 I worked with the team to define what a reviewer needed to see, then built the recording intake, analysis and reporting workflow. After each processed stream, the manager could go straight to the moments that needed attention. The creator received specific actions for the next broadcast.
 
-Several managers used the system. The agency accelerated recruitment as routine review took less of their time. The daily volume above describes the workload of a fully staffed manager. It is not a measured time saving.
+Several managers used the system. The agency accelerated recruitment as routine review took less of their time.
 
 ## Two reviews from the same workflow
 
@@ -22,21 +22,13 @@ Several managers used the system. The agency accelerated recruitment as routine 
 | Creator feedback | [Spanish](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/coach-es.html) · [Russian](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/coach-ru.html) | [Spanish](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/coach-es.html) · [Russian](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/coach-ru.html) |
 | Redacted workbooks | [Download XLSX](https://dervish54.github.io/stream-quality-analyzer/examples/needs-improvement/report.xlsx) | [Download XLSX](https://dervish54.github.io/stream-quality-analyzer/examples/moderate-performer/report.xlsx) |
 
-The first creator left three opportunities unused. The second kept the conversation moving but often skipped part of the invitation. These are different coaching needs. The labels describe the excerpts only. The samples differ in length and do not establish an overall ranking.
+The first creator left three opportunities unused. The second kept the conversation moving but often skipped part of the invitation.
 
 | Manager view · Needs improvement | Creator view · Moderate performer |
 |---|---|
 | ![Russian manager report](docs/examples/needs-improvement/manager.png) | ![Spanish creator feedback](docs/examples/moderate-performer/coach-es.png) |
 
-Each report opens in the browser. Use the links at the top to switch between the manager summary and coaching in Spanish or Russian, or download the workbook.
-
-### Reading the examples
-
-I used anonymized Spanish transcript excerpts and Luna with medium reasoning. I combined the classification tasks into one request per excerpt, then used the project's metric calculations, manager and coach generators and Python workbook builder. The public copies omit original speech, private references and video scores. Coaching examples in the source tree are fictional.
-
-The phone walkthroughs are AI reconstructions, retouched for publication. They illustrate what a reviewer might see. They were never used to score the original broadcasts. A text classification cannot establish that a creator showed every step on screen.
-
-The workbooks model the historical subscription and fallback pricing assumptions. [Cost assumptions and reference rates](https://dervish54.github.io/stream-quality-analyzer/examples/costs.html) explain the estimates. No live client data, Google Sheets or Telegram destinations are linked.
+*Examples use anonymized transcript excerpts and reconstructed visuals to protect client confidentiality. Processing costs are estimates.*
 
 ## Production workflow
 
